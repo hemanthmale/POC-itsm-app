@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="POC Change Details" section_id="e029a93b83cb3210569bffd6feaad371" sys_domain="global" table="change_request" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 19:28:09</sys_created_on>
+            <sys_id>eb99a93b83cb3210569bffd6feaad37b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="POC Change Details" display_value="POC Change Details" name="change_request" sys_domain="global" view="Default view">e029a93b83cb3210569bffd6feaad371</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 19:28:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>reason</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 19:28:09</sys_created_on>
+            <sys_id>a799a93b83cb3210569bffd6feaad37c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="POC Change Details" display_value="POC Change Details" name="change_request" sys_domain="global" view="Default view">e029a93b83cb3210569bffd6feaad371</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 19:28:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>type</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 19:28:09</sys_created_on>
+            <sys_id>2f99a93b83cb3210569bffd6feaad37c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="POC Change Details" display_value="POC Change Details" name="change_request" sys_domain="global" view="Default view">e029a93b83cb3210569bffd6feaad371</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 19:28:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>POC Change Details</caption>
+            <header>false</header>
+            <name>change_request</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 19:26:03</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e029a93b83cb3210569bffd6feaad371</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>change_request</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="POC ITSM Enhancements" source="x_1866973_poc_itsm">065a91fb83c33210569bffd6feaad3e6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="POC ITSM Enhancements">065a91fb83c33210569bffd6feaad3e6</sys_scope>
+            <sys_update_name>sys_ui_section_e029a93b83cb3210569bffd6feaad371</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 19:26:03</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>
