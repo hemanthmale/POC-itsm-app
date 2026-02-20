@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="f7bf193f838b3210569bffd6feaad3f1" sys_domain="global" table="x_1866973_poc_itsm_poc_incident" version="3">
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1866973_poc_itsm_poc_incident</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 18:45:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f7bf193f838b3210569bffd6feaad3f1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1866973_poc_itsm_poc_incident</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="POC ITSM Enhancements" source="x_1866973_poc_itsm">065a91fb83c33210569bffd6feaad3e6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="POC ITSM Enhancements">065a91fb83c33210569bffd6feaad3e6</sys_scope>
+            <sys_update_name>sys_ui_form_sections_f7bf193f838b3210569bffd6feaad3f1</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 18:45:02</sys_updated_on>
+            <sys_user/>
+            <view display_value="Cxs_popup" name="cxs_popup">9769b79653a823004247ddeeff7b12fe</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

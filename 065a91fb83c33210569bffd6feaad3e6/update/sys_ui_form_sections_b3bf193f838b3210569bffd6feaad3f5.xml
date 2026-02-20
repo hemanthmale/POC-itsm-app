@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="b3bf193f838b3210569bffd6feaad3f5" sys_domain="global" table="x_1866973_poc_itsm_poc_incident" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 18:45:03</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0ccf593f838b3210569bffd6feaad308</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1866973_poc_itsm_poc_incident" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="e53c64d153c230108125ddeeff7b12e3">b3bf193f838b3210569bffd6feaad3f5</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="e53c64d153c230108125ddeeff7b12e3">7fbf193f838b3210569bffd6feaad3fc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 18:45:03</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 18:45:03</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4ccf593f838b3210569bffd6feaad30e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1866973_poc_itsm_poc_incident" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="e53c64d153c230108125ddeeff7b12e3">b3bf193f838b3210569bffd6feaad3f5</sys_ui_form>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="e53c64d153c230108125ddeeff7b12e3">00cf593f838b3210569bffd6feaad309</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 18:45:03</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 18:45:03</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>00cf593f838b3210569bffd6feaad314</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1866973_poc_itsm_poc_incident" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="e53c64d153c230108125ddeeff7b12e3">b3bf193f838b3210569bffd6feaad3f5</sys_ui_form>
+            <sys_ui_section caption="Related Records" display_value="Related Records" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="e53c64d153c230108125ddeeff7b12e3">40cf593f838b3210569bffd6feaad30f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 18:45:03</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 18:45:03</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>7bbf193f838b3210569bffd6feaad3fc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1866973_poc_itsm_poc_incident" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="e53c64d153c230108125ddeeff7b12e3">b3bf193f838b3210569bffd6feaad3f5</sys_ui_form>
+            <sys_ui_section caption="Resolution Information" display_value="Resolution Information" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="e53c64d153c230108125ddeeff7b12e3">3bbf193f838b3210569bffd6feaad3f7</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 18:45:03</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1866973_poc_itsm_poc_incident</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 18:45:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b3bf193f838b3210569bffd6feaad3f5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1866973_poc_itsm_poc_incident</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="POC ITSM Enhancements" source="x_1866973_poc_itsm">065a91fb83c33210569bffd6feaad3e6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="POC ITSM Enhancements">065a91fb83c33210569bffd6feaad3e6</sys_scope>
+            <sys_update_name>sys_ui_form_sections_b3bf193f838b3210569bffd6feaad3f5</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 18:45:02</sys_updated_on>
+            <sys_user/>
+            <view display_value="ITAM Workspace" name="itam_workspace">e53c64d153c230108125ddeeff7b12e3</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

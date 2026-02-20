@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="67bf193f838b3210569bffd6feaad386" sys_domain="global" table="x_1866973_poc_itsm_poc_incident" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 18:45:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>37bf193f838b3210569bffd6feaad3ae</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1866973_poc_itsm_poc_incident" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="18c568e37381301045216238edf6a7b8">67bf193f838b3210569bffd6feaad386</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="Default view">bbbf193f838b3210569bffd6feaad39e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 18:45:02</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 18:45:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b7bf193f838b3210569bffd6feaad39e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1866973_poc_itsm_poc_incident" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="18c568e37381301045216238edf6a7b8">67bf193f838b3210569bffd6feaad386</sys_ui_form>
+            <sys_ui_section caption="Summary" display_value="Summary" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="18c568e37381301045216238edf6a7b8">2fbf193f838b3210569bffd6feaad396</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 18:45:02</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 18:45:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>6fbf193f838b3210569bffd6feaad38d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1866973_poc_itsm_poc_incident" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="18c568e37381301045216238edf6a7b8">67bf193f838b3210569bffd6feaad386</sys_ui_form>
+            <sys_ui_section caption="Summary Lookup" display_value="Summary Lookup" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="18c568e37381301045216238edf6a7b8">ebbf193f838b3210569bffd6feaad388</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 18:45:01</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 18:45:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2bbf193f838b3210569bffd6feaad396</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1866973_poc_itsm_poc_incident" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="18c568e37381301045216238edf6a7b8">67bf193f838b3210569bffd6feaad386</sys_ui_form>
+            <sys_ui_section caption="Business Impact" display_value="Business Impact" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="18c568e37381301045216238edf6a7b8">27bf193f838b3210569bffd6feaad393</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 18:45:02</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 18:45:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>23bf193f838b3210569bffd6feaad393</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1866973_poc_itsm_poc_incident" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="18c568e37381301045216238edf6a7b8">67bf193f838b3210569bffd6feaad386</sys_ui_form>
+            <sys_ui_section caption="Impact" display_value="Impact" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="18c568e37381301045216238edf6a7b8">63bf193f838b3210569bffd6feaad38e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 18:45:01</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 18:45:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>fbbf193f838b3210569bffd6feaad3b1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1866973_poc_itsm_poc_incident" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="18c568e37381301045216238edf6a7b8">67bf193f838b3210569bffd6feaad386</sys_ui_form>
+            <sys_ui_section caption="Cause" display_value="Cause" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="18c568e37381301045216238edf6a7b8">3bbf193f838b3210569bffd6feaad3ae</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 18:45:02</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 18:45:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>33bf193f838b3210569bffd6feaad3b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1866973_poc_itsm_poc_incident" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="18c568e37381301045216238edf6a7b8">67bf193f838b3210569bffd6feaad386</sys_ui_form>
+            <sys_ui_section caption="Resolution" display_value="Resolution" name="x_1866973_poc_itsm_poc_incident" sys_domain="global" view="18c568e37381301045216238edf6a7b8">ffbf193f838b3210569bffd6feaad3b1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 18:45:02</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1866973_poc_itsm_poc_incident</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-20 18:45:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>67bf193f838b3210569bffd6feaad386</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1866973_poc_itsm_poc_incident</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="POC ITSM Enhancements" source="x_1866973_poc_itsm">065a91fb83c33210569bffd6feaad3e6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="POC ITSM Enhancements">065a91fb83c33210569bffd6feaad3e6</sys_scope>
+            <sys_update_name>sys_ui_form_sections_67bf193f838b3210569bffd6feaad386</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-20 18:45:01</sys_updated_on>
+            <sys_user/>
+            <view display_value="SOW-Incident-Overview" name="sow_incident_overview">18c568e37381301045216238edf6a7b8</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>
