@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Change Request" source="com.snc.change_request">57fe150df4a322104f3475eb2440bcf7</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-20 19:17:10</sys_created_on>
+        <sys_id>e617ed7783cb3210569bffd6feaad339</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="POC ITSM Enhancements" source="x_1866973_poc_itsm">065a91fb83c33210569bffd6feaad3e6</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-20 19:17:10</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category display_value="">Custom Applications</category>
+        <description>This is app for POC ITSM enhancements</description>
+        <device_type>browser</device_type>
+        <hint>This is app for POC ITSM enhancements</hint>
+        <name/>
+        <order/>
+        <roles>x_1866973_poc_itsm.poc_itsm_admin,x_1866973_poc_itsm.poc_itsm_itil,x_1866973_poc_itsm.poc_itsm_user</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-20 18:32:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>67dc5177838b3210569bffd6feaad386</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>POC ITSM Enhancements</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="POC ITSM Enhancements" source="x_1866973_poc_itsm">065a91fb83c33210569bffd6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="POC ITSM Enhancements">065a91fb83c33210569bffd6feaad3e6</sys_scope>
+        <sys_update_name>sys_app_application_67dc5177838b3210569bffd6feaad386</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-20 18:32:28</sys_updated_on>
+        <title>POC ITSM Enhancements</title>
+        <view_name/>
+    </sys_app_application>
+</record_update>

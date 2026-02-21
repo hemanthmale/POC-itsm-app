@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d0076d7783cb3210569bffd6feaad30e" extends="change_request" label="POC Change" max_length="40" name="x_1866973_poc_itsm_poc_change" type="collection">
+        <element label="POC Change Risk Score" max_length="40" name="poc_change_risk_score" type="integer"/>
+        <element label="POC Rollback Required" max_length="40" name="poc_rollback_required" type="boolean"/>
+        <element label="POC Deployment Notes" max_length="4000" name="poc_deployment_notes" type="journal"/>
+    </element>
+</database>

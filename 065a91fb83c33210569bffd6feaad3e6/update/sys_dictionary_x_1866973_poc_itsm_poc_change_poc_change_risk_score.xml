@@ -52,7 +52,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-02-20 19:19:21</sys_created_on>
-        <sys_id>7c27ed7783cb3210569bffd6feaad344</sys_id>
         <sys_name>POC Change Risk Score</sys_name>
         <sys_package display_value="POC ITSM Enhancements" source="x_1866973_poc_itsm">065a91fb83c33210569bffd6feaad3e6</sys_package>
         <sys_policy/>

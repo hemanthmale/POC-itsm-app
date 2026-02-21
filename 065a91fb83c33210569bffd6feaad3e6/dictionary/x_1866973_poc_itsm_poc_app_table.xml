@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="eacc953b838b3210569bffd6feaad3d0" label="poc_app_table" max_length="40" name="x_1866973_poc_itsm_poc_app_table" type="collection">
+        <element label="Number" max_length="40" name="number" type="integer"/>
+    </element>
+</database>

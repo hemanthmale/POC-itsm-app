@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="0e6e997b838b3210569bffd6feaad3e1" extends="incident" label="POC Incident" max_length="40" name="x_1866973_poc_itsm_poc_incident" type="collection">
+        <element label="POC Impacted Application" max_length="32" name="poc_impacted_application" reference="cmdb_ci" type="reference"/>
+        <element choice="1" label="POC Business Impact" max_length="40" name="poc_business_impact" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Low" sequence="200"/>
+                <element inactive="true" inactive_on_update="true" label="Low" sequence="0"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="Medium"/>
+                <element inactive="true" inactive_on_update="true" label="High" sequence="1" value="High"/>
+                <element inactive_on_update="false" label="High" sequence="300"/>
+            </choice>
+        </element>
+        <element label="POC Root Cause Summary" max_length="40" name="poc_root_cause_summary" type="string"/>
+    </element>
+</database>
